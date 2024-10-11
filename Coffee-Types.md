@@ -12,11 +12,14 @@ The moderate coffee for coffee beans, brewed with 2 Water and a bucket of milk.<
 It refills 3.5 hunger pops and gives 5.5 saturation.
 ### Espresso
 ![espresso recipe](https://github.com/user-attachments/assets/6ea81c6f-8e60-42dd-a11a-4c44deedcc7b)<br>
-Espresso is meant to be the strongest coffee for coffee beans.<br>
-It's brewed with 3 Water and another coffee bean.<br>
+Espresso is meant to be the strongest coffee for coffee beans. It's brewed with 3 Water and another coffee bean.<br>
+It gives 3.5 hunger pops and 4.5 saturation.<br>
 It gives Speed I for 15 seconds.
 ### Garbage
 ![garbage recipe](https://github.com/user-attachments/assets/77de578e-f8ee-401b-887e-e2663e24d2a9)<br>
+Garbage is a joke from a mod I made. Originally Fantasy Coffee features the 3 Overworld beans and was part of a different mod that I had made for a server, which featured tape. As a joke, if you brewed coffee with tape, it would make this. When I separated the coffee maker and the beans into its own mod, the recipe was changed to use rotten flesh.<br>
+It gives 1.5 hunger pops and 1.5 saturation.<br><br>
+It also gives the nausea effect for 5 seconds.
 ## Bufula Beans
 ### Chilly Sweet Coffee
 ![chillysweet recipe](https://github.com/user-attachments/assets/7fae67e5-a1fd-4ddf-8006-2dede99d328b)<br>
