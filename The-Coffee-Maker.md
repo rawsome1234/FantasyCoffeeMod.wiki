@@ -2,11 +2,11 @@
 The coffee maker is the main block (and only block) added by the mod. It's how you brew coffee!
 
 ### Recipe
-![Coffee maker recipe](https://imgur.com/0x0iiKB)
+![coffee maker recipe](https://github.com/user-attachments/assets/8067bde9-dca6-49bd-a2d3-55e2a8449536)
 
 The coffee maker takes water, a bean, a mug, and a special ingredient to brew. Each coffee takes a different amount of time to brew, and a different amount of water.
 
-![Coffee Maker UI](https://imgur.com/eu8sT9S)
+![coffee maker filled UI](https://github.com/user-attachments/assets/d031b662-fd3b-4bf7-8aba-431a7df1715a)
 ### Water
 The coffee maker can hold up to 12 bottles of water. Water can be added via water buckets or water bottles. Buckets count as 3 water bottles.
 
