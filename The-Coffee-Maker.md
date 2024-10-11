@@ -2,7 +2,7 @@
 The coffee maker is the main block (and only block) added by the mod. It's how you brew coffee!
 
 ### Recipe
-[Coffee maker recipe](https://imgur.com/0x0iiKB)
+![Coffee maker recipe](https://imgur.com/0x0iiKB)
 
 The coffee maker takes water, a bean, a mug, and a special ingredient to brew. Each coffee takes a different amount of time to brew, and a different amount of water.
 
