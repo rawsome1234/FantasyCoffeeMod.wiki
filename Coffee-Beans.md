@@ -1,4 +1,3 @@
-# Coffee Beans
 Beans can be found in your minecraft world and are used to create various coffee types. There are 5 types of beans, 3 of which can be found in chests.
 
 ## Planting and Growing Beans
