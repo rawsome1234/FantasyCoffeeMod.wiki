@@ -62,12 +62,12 @@ Effects: Fire Resistance I (10 seconds)**
 ![molten recipe](https://github.com/user-attachments/assets/fb80e169-0a75-4c6b-a9db-3f36c9fb639e)<br>
 When designing the strongest coffees for the hellfire and eldritch beans, I wanted to create custom effects for them. I ended up making custom effects for the moderate coffees as well, which starts us at the molten coffee. It takes 6 water and a magma cream.<br>
 **Hunger: 4 hunger pops and 4.5 saturation<br>
-Effects: Ember Cloak I (20 seconds)**
+Effects: [Ember Cloak I](https://github.com/rawsome1234/FantasyCoffeeMod/wiki/Custom-Effects#ember-cloak) (20 seconds)**
 ### Blaze Brew
 ![blaze brew recipe](https://github.com/user-attachments/assets/44f83865-82fd-471b-b126-0468ae1992d6)<br>
 The strong coffee for hellfire beans, it offers a unique and powerful special effect. It is intended to be one of the two strongest foods in the mod, but also is more difficult to brew as a result, requiring 9 water, as opposed to the usual 6 or less. When creating the hellfire coffees, I wanted to design one around blazes, and thus Blaze Brew was created. The blaze rod in the coffee is meant to be a kind of stirring stick. It takes 9 water and a blaze rod.<br>
 **Hunger: 8 hunger pops and 10 saturation<br>
-Effects: Fiery Aura I (30 seconds), Fire Resistance I (20 seconds, 50% chance)**
+Effects: [Fiery Aura I](https://github.com/rawsome1234/FantasyCoffeeMod/wiki/Custom-Effects#fiery-aura) (30 seconds), Fire Resistance I (20 seconds, 50% chance)**
 ## Eldritch Beans
 ### Cloud Coffee
 ![cloud recipe](https://github.com/user-attachments/assets/59b6129a-c33d-4e15-98e0-a9512350118e)<br>
@@ -78,9 +78,9 @@ Effects: Levitation I (5 seconds)**
 ![ethereal recipe](https://github.com/user-attachments/assets/232c7870-cb2d-4f44-be58-e446293c0ed8)<br>
 The ethereal brew is one I knew I wanted to make. What it looked like or what it did was up in the air, but I wanted to make a coffee with the name "Ethereal Brew". The coffee was designed after its effect. It takes 6 water and a chorus fruit.<br>
 **Hunger: 6 hunger pops and 6.5 saturation<br>
-Effects: Temporal Anchor I (1.5 minutes)**
+Effects: [Temporal Anchor I](https://github.com/rawsome1234/FantasyCoffeeMod/wiki/Custom-Effects#temporal-anchor) (1.5 minutes)**
 ### Ambrosia Blessing
 ![ambrosia recipe](https://github.com/user-attachments/assets/011cf8b0-6b2d-471f-8937-04796e0ca885)<br>
 The other of the two strongest coffees in the mod, challenged only by the blaze brew. Other coffees have their uses, but they don't hold a candle to the two strongest coffees. It takes 9 water and a golden apple.<br>
 **Hunger: 8 hunger pops and 10 saturation<br>
-Effects: Ambrosia II (30 seconds), Resistance II (15 seconds)**
+Effects: [Ambrosia II](https://github.com/rawsome1234/FantasyCoffeeMod/wiki/Custom-Effects#ambrosia) (30 seconds), Resistance II (15 seconds)**
