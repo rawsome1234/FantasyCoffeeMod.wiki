@@ -1,4 +1,3 @@
-# The Coffee Maker
 The coffee maker is the main block (and only block) added by the mod. It's how you brew coffee! To mine it, it must be mined with an iron pickaxe.
 
 ## Recipe
