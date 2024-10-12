@@ -1,7 +1,7 @@
 # Recipes
 ![coffee maker filled UI](https://github.com/user-attachments/assets/bf0b3cfc-f0fa-4402-bc49-d2f5bcf5e6ab)<br>
 Recipes are made up of a type of coffee bean, a mug, a certain amount of water, and a unique item. Each bean type has 3 Coffees associated with it, organized in a "weak", "moderate", and "strong" kind of coffee, although they still are useful in their own way.
-## Coffee Beans
+## [Coffee Beans](https://github.com/rawsome1234/FantasyCoffeeMod/wiki/Coffee-Beans#coffee-beans)
 ### Coffee
 ![coffee recipe](https://github.com/user-attachments/assets/3c0070c8-824b-4c02-bf14-5c4cb2697293)<br>
 The base coffee, brewed using 1 Water and a piece paper meant to represent a coffee filter.<br>
@@ -20,7 +20,7 @@ Effects: Speed I (15 seconds)**
 Garbage is a joke from a mod I made. Originally Fantasy Coffee features the 3 Overworld beans and was part of a different mod that I had made for a server, which featured tape. As a joke, if you brewed coffee with tape, it would make this. When I separated the coffee maker and the beans into its own mod, the recipe was changed to use rotten flesh.<br>
 **Hunger: 1.5 hunger pops and 1.5 saturation<br><br>
 Effects: _Nausea I (5 seconds)_**
-## Bufula Beans
+## [Bufula Beans](https://github.com/rawsome1234/FantasyCoffeeMod/wiki/Coffee-Beans#bufula-beans-and-molzen-beans)
 ### Chilly Sweet Coffee
 ![chillysweet recipe](https://github.com/user-attachments/assets/7fae67e5-a1fd-4ddf-8006-2dede99d328b)<br>
 The first coffee made using bufula beans. From here down, every coffee gives a status as well. This coffee needs 2 Water and a sweet berry.<br>
@@ -36,7 +36,7 @@ Effects: Resistance I (10 seconds)**
 Since this was originally part of a different mod, and the hellfire and eldritch beans were added when they were separated, the Frosty Brew and Heart Attack were both supposed to be the best coffees offered. They were slightly weakened in this version, but they're still very strong. Frosty Brew requires 6 water and a snowball.<br>
 **Hunger: 5 hunger pops and 8 saturation<br>
 Effects: Strength I (10 seconds), Resistance I (10 seconds), _Slowness I (5 seconds)_**
-## Molzen Beans
+## [Molzen Beans](https://github.com/rawsome1234/FantasyCoffeeMod/wiki/Coffee-Beans#bufula-beans-and-molzen-beans)
 ### Summer Brew
 ![summer brew recipe](https://github.com/user-attachments/assets/26639938-7336-451c-87c1-261deb68db23)<br>
 The summer brew was one of the hardest coffees to create. It took me a while to come up with, but I'm fairly happy with it in the end. It takes 3 water and a sunflower.<br>
@@ -52,7 +52,7 @@ Effects: Haste I (10 seconds)**
 The molzen equivalent of the Frosty Brew, it also used to be one of the most powerful coffees. While Frosty Brew offers a more tank-y but still usable attack style, Heart Attack is more pointed at faster attacks. Heart attack also got a small redesign. It originally had a heart on the front, but I ended up changing it so it was more visually consistent with the other coffees, none of which have a design on the mug. It takes 6 water and sugar.<br>
 **Hunger: 5 hunger pops and 8 saturation<br>
 Effects: Strength I (10 seconds), Speed I (10 seconds), _Nausea I (5 seconds)_**
-## Hellfire Beans
+## [Hellfire Beans](https://github.com/rawsome1234/FantasyCoffeeMod/wiki/Coffee-Beans#hellfire-beans)
 ### Infernal Coffee
 ![infernal recipe](https://github.com/user-attachments/assets/0bfdba76-7d65-46d0-801a-47af51657f60)<br>
 Infernal coffee is the first of the new coffees. After the mod was made into its own mod, I wanted to add the hellfire and eldritch beans, since I had the idea for dimension-based beans when first designing the coffees. After deciding I was going to add them, this was the first one designed. It takes 4 water and a glowstone dust.<br>
@@ -68,7 +68,7 @@ Effects: [Ember Cloak I](https://github.com/rawsome1234/FantasyCoffeeMod/wiki/Cu
 The strong coffee for hellfire beans, it offers a unique and powerful special effect. It is intended to be one of the two strongest foods in the mod, but also is more difficult to brew as a result, requiring 9 water, as opposed to the usual 6 or less. When creating the hellfire coffees, I wanted to design one around blazes, and thus Blaze Brew was created. The blaze rod in the coffee is meant to be a kind of stirring stick. It takes 9 water and a blaze rod.<br>
 **Hunger: 8 hunger pops and 10 saturation<br>
 Effects: [Fiery Aura I](https://github.com/rawsome1234/FantasyCoffeeMod/wiki/Custom-Effects#fiery-aura) (30 seconds), Fire Resistance I (20 seconds, 50% chance)**
-## Eldritch Beans
+## [Eldritch Beans](https://github.com/rawsome1234/FantasyCoffeeMod/wiki/Coffee-Beans#eldritch-beans)
 ### Cloud Coffee
 ![cloud recipe](https://github.com/user-attachments/assets/59b6129a-c33d-4e15-98e0-a9512350118e)<br>
 The eldritch bean is intended to be more mysterious and powerful, and what better way to reflect that by making the coffees more interesting! The first one is just full-stop drinking a cloud. It takes 4 water and a snow block.<br>
