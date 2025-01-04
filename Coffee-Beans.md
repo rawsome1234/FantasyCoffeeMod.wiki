@@ -15,11 +15,11 @@ These two beans cannot be found in chests. Instead they are obtained by planting
 
 ## Hellfire Beans
 ![hellfire](https://github.com/user-attachments/assets/69bf7cec-e386-4db1-95d9-b8c10927e207)<br>
-Hellfire beans can only be found in the nether. They can be found at a 30% chance in Nether Fortresses, or a 30% chance from Bastion Treasure chests. They can be planted on netherrack, soul sand, or soul soil. They can also be grown in the overworld or end, but not in cold biomes.
+Hellfire beans can only be found in the nether. They can be found at a 30% chance in Nether Fortresses, or a 30% chance from Bastion Treasure chests. They can be planted on netherrack, soul sand, or soul soil. They can also be grown in the overworld or the end, but not in cold biomes.
 
 ## Eldritch Beans
 ![eldritch](https://github.com/user-attachments/assets/e1ac4507-14c6-4d2c-89db-1e56c65c07a3)<br>
-Eldritch beans can only be found in the end, at a 40% chance in end city chests. In the same was bufula and molzen beans parallel each other, both in idea and coffees, so do hellfire and eldritch beans. Eldritch beans can be planted exclusively on end stone in any dimension.
+Eldritch beans can only be found in the end, at a 40% chance in end city chests. In the same way bufula and molzen beans parallel each other, both in idea and coffees, so do hellfire and eldritch beans. Eldritch beans can be planted exclusively on end stone in any dimension.
 
 # Biome Temperatures
 Beans that are temperature dependent work off of what the actual minecraft temperature of the biome is. A _warm_ biome is any biome with a temperature greater than 0.9. A _cold_ biome is any biome with a temperature below 0.0. Any biome with a temperature between 0.0 and 0.9 is temperate.<br><br>
